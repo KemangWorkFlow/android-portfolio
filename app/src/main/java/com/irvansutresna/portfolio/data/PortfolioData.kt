@@ -167,8 +167,8 @@ object PortfolioData {
             year = "2024",
             category = ProjectCategory.LIBRARY,
             links = listOf(
-                ProjectLink("GitHub", "https://github.com/KemangWorkFlow?tab=repositories"),
-                ProjectLink("Dokumentasi", "https://github.com/KemangWorkFlow?tab=repositories"),
+                ProjectLink("GitHub", "https://github.com/KemangWorkFlow/android-portfolio"),
+                ProjectLink("Dokumentasi", "https://github.com/KemangWorkFlow/android-portfolio#readme"),
             ),
         ),
         Project(
@@ -189,7 +189,7 @@ object PortfolioData {
             year = "2023",
             category = ProjectCategory.MOBILE,
             links = listOf(
-                ProjectLink("Play Store", "https://play.google.com/store/apps/details?id=com.example.nexus"),
+                ProjectLink("GitHub", "https://github.com/KemangWorkFlow/android-portfolio"),
             ),
         ),
         Project(
@@ -209,7 +209,7 @@ object PortfolioData {
             year = "2023",
             category = ProjectCategory.TOOLING,
             links = listOf(
-                ProjectLink("GitHub", "https://github.com/KemangWorkFlow?tab=repositories"),
+                ProjectLink("GitHub", "https://github.com/KemangWorkFlow/android-portfolio"),
             ),
         ),
         Project(
@@ -229,7 +229,7 @@ object PortfolioData {
             year = "2022",
             category = ProjectCategory.SYSTEM,
             links = listOf(
-                ProjectLink("GitHub", "https://github.com/KemangWorkFlow?tab=repositories"),
+                ProjectLink("GitHub", "https://github.com/KemangWorkFlow/android-portfolio"),
             ),
         ),
     )
