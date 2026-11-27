@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!--
+      mipmap-anydpi-v26 dipakai untuk adaptive-icon. Folder "-v26" sebenarnya
+      redundant karena minSdk sudah 26, tapi AAPT2 tetap membutuhkan qualifier
+      versi untuk mengenali elemen <adaptive-icon>. Jadi warning ini di-suppress.
+    -->
+    <issue id="ObsoleteSdkInt" severity="ignore" />
+</lint>

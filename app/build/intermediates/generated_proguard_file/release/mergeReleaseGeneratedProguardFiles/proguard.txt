@@ -1,0 +1,2 @@
+-keep,allowobfuscation,allowshrinking class com.irvansutresna.portfolio.ui.PortfolioViewModel
+-keep,allowobfuscation,allowshrinking class com.irvansutresna.portfolio.ui.PortfolioViewModel
