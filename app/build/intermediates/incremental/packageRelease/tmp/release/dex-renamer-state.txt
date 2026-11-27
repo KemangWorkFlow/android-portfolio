@@ -1,4 +1,0 @@
-#Wed Nov 25 23:42:51 WIB 2026
-base.0=/home/irvan/Work/android-portfolio/app/build/intermediates/dex/release/minifyReleaseWithR8/classes.dex
-path.0=classes.dex
-renamed.0=classes.dex
